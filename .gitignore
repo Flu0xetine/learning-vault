@@ -4,4 +4,5 @@
 !.env.example
 
 # Keep personal daily notes local
-/00_Daily/
+/00_Daily/*
+!/00_Daily/.gitkeep
