@@ -2,3 +2,6 @@
 .env
 .env.*
 !.env.example
+
+# Keep personal daily notes local
+/00_Daily/
