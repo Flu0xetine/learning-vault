@@ -10,7 +10,13 @@ def get_weather(city: str) -> str:
     # 模型只知道参数的类型
     print(get_weather.__doc__)
     return f"{city}今天晴，最高气温 26℃"
-
+# 效果相当于
+# return {
+#     "messages": [
+#         ToolMessage(content="北京今天晴，最高气温 26℃")
+#     ]
+# }
+# 无法修改其他状态字段，修改需要 return command(...)
 
 @tool(parse_docstring=True) # 要求解析并生成参数的描述
 def get_weather(city: str) -> str:
