@@ -6,7 +6,3 @@
 # Keep personal daily notes local
 /00_Daily/*
 !/00_Daily/.gitkeep
-
-# Draft files
-*[dD][rR][aA][fF][tT]*
-!*[dD][rR][aA][fF][tT]*/
