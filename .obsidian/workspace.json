@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "05ad1170a7b636fb",
+        "id": "14c1d97cf387f64d",
         "type": "tabs",
         "children": [
           {
-            "id": "0c8295530b8f70f1",
+            "id": "dc59d1b38b406005",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Areas/python/赋值、可不可变对象.md",
+                "file": "20_Areas/深度学习/notes/draft AE自编码器.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "赋值、可不可变对象"
+              "title": "draft AE自编码器"
             }
           }
         ]
@@ -188,43 +191,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "0c8295530b8f70f1",
+  "active": "dc59d1b38b406005",
   "lastOpenFiles": [
-    "20_Areas/python/PythonLib.md",
-    "20_Areas/python/赋值、可不可变对象.md",
-    "30_Papers/多模态融合.md",
-    "20_Areas/python",
+    "20_Areas/深度学习/notes/draft 生成模型.md",
+    "20_Areas/深度学习/notes/draft AE自编码器.md",
+    "20_Areas/深度学习/notes/多模态融合.md",
+    "20_Areas/Pytorch/draft backward().md",
+    "20_Areas/Pytorch/notes/PyTorch 模型保存与加载.md",
+    "20_Areas/Pytorch/notes/自动微分 反向传播 backward().md",
+    "20_Areas/Pytorch/notes/LoRA 实现.md",
+    "20_Areas/算法/分治/Untitled.md",
+    "20_Areas/算法/分治/分治策略.md",
+    "20_Areas/算法/分治/大整数乘法.md",
     "20_Areas/Untitled.md",
-    "20_Areas/Pytorch/code/123.ipynb",
-    "20_Areas/Pytorch/code",
-    "20_Areas/Pytorch/PyTorch学习路线.md",
-    "20_Areas/Pytorch",
-    "30_Papers/微调-参数更新方式.md",
-    "30_Papers/微调-监督信号与优化方法.md",
-    "30_Papers/Untitled",
-    "30_Papers/微调-训练流程总览.md",
-    "00_Daily/2026-11-18.md",
-    "file:/Users/fluoxetined/.codex/visualizations/2026/11/17/01a1e93b-59e3-7822-8332-9bc0ce8d4e47/A-Mem-中文实验表格.md",
-    "file:/Users/fluoxetined/.codex/visualizations/2026/11/17/01a1e93b-59e3-7822-8332-9bc0ce8d4e47/A-Mem-全部实验数据.md",
-    "30_Papers/微调-训练目标与监督信号.md",
-    "30_Papers/微调-具体优化算法.md",
-    "30_Papers/CT-CLIP.md",
-    "40_projects/DocQA/Untitled.md",
-    "40_projects/DocQA",
-    "40_projects",
-    "00_Daily/2026-09-22.md",
-    "30_Papers",
-    "20_Areas/LangGraph/codes/07_3_tool_node.py",
-    "20_Areas/LangGraph/codes/07_2_tool_node.py",
-    "00_Daily/2026-09-20.md",
-    "20_Areas/FastAPI/project/README.md",
-    "20_Areas/FastAPI/notes/005-上下文管理器与资源清理.md",
-    "00_Daily/2026-09-19.md",
-    "20_Areas/FastAPI/notes/004-Protocol与接口兼容.md",
-    "20_Areas/FastAPI/notes/003-超时取消与任务清理.md",
-    "20_Areas/FastAPI/FastAPI.md",
-    "20_Areas/FastAPI/notes/001-协程与事件循环的等待机制.md",
-    "90_Templates/Daily_Template.md",
-    "20_Areas/FastAPI/notes/002-并发任务与结果收集.md"
+    "20_Areas/算法/分治",
+    "20_Areas/算法",
+    "20_Areas/Untitled 1.md",
+    "20_Areas/深度学习/notes/draft 自监督学习.md",
+    "20_Areas/深度学习/notes/微调-监督信号与优化方法.md",
+    "20_Areas/深度学习/notes/draft 对比学习.md",
+    "20_Areas/深度学习/notes/draft 信息瓶颈.md",
+    "20_Areas/深度学习/models/draft template.md",
+    "MoCo.md",
+    "20_Areas/深度学习/models",
+    "20_Areas/深度学习/notes/draft 归纳偏置.md",
+    "20_Areas/深度学习/notes/draft 表示学习.md",
+    "20_Areas/深度学习/notes/draft 流形假说.md",
+    "20_Areas/深度学习/notes/draft 表示坍缩.md",
+    "20_Areas/Pytorch/draft PEFT.md",
+    "20_Areas/Pydantic/notes/05-外部字段映射与额外字段处理.md",
+    "20_Areas/Pydantic/notes/draft 序列化与反序列化.md",
+    "20_Areas/Pydantic/notes/04-模型与字典及JSON的转换.md",
+    "20_Areas/FastAPI/projects/2_model_api/__pycache__/main.cpython-313.pyc",
+    "20_Areas/FastAPI/projects/2_model_api/main.py",
+    "20_Areas/FastAPI/projects/2_model_api/__pycache__",
+    "20_Areas/FastAPI/projects/2_model_api",
+    "20_Areas/FastAPI/projects/1_model-hub/__pycache__/main.cpython-313.pyc",
+    "20_Areas/FastAPI/projects/1_model-hub/main.py",
+    "20_Areas/FastAPI/projects/1_model-hub/__pycache__",
+    "Pasted image 20261214185848.png"
   ]
 }
